@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Наталія Гевко — маркетолог і дизайнер. Стратегія, таргетована реклама та рекламні креативи для розвитку бізнесу.">
+  <meta name="theme-color" content="#111111">
+  <title>Наталія Гевко — маркетолог · дизайнер</title>
+  <style>
+    :root{--ink:#111;--paper:#f5f4ef;--muted:#77766f;--lime:#d8ff3e;--line:rgba(17,17,17,.14);--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    header{padding:25px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-size:15px;font-weight:850;letter-spacing:-.04em}
+    .brand span{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+    nav{display:flex;gap:26px;font-size:12px;color:#555}
+    nav a:hover,.text-link:hover{opacity:.6}
+    .contact-top{font-size:12px;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:5px}
+    .hero{padding:90px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:end}
+    .eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#68685f;font-weight:700}
+    h1{font-size:clamp(54px,8.5vw,112px);line-height:.91;letter-spacing:-.085em;margin:24px 0 28px;font-weight:850}
+    h1 em{font-style:normal;color:#88877e}
+    .intro{font-size:17px;line-height:1.65;color:#55544e;max-width:560px}
+    .hero-side{background:var(--lime);padding:27px 28px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+    .hero-side .big{font-size:56px;letter-spacing:-.08em;font-weight:850;line-height:1}
+    .hero-side p{font-size:13px;line-height:1.5;max-width:230px;margin:20px 0 0}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 20px;font-size:12px;font-weight:800;letter-spacing:.02em;background:var(--ink);color:white;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#333}
+    .btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+    section{padding:76px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;margin-bottom:38px}
+    h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.07em;line-height:.98;margin:12px 0 0}
+    .section-note{max-width:290px;font-size:13px;line-height:1.6;color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .stat{padding:25px 22px 27px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:155px}
+    .stat strong{font-size:clamp(30px,4vw,47px);letter-spacing:-.07em;display:block;margin-bottom:14px}
+    .stat span{font-size:12px;line-height:1.5;color:#65645d}
+    .highlight{background:var(--ink);color:white;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin-top:22px}
+    .highlight strong{font-size:clamp(38px,6vw,68px);letter-spacing:-.08em;color:var(--lime);line-height:.95}
+    .highlight p{font-size:14px;line-height:1.65;color:#c5c5bd;margin:0}
+    .services{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+    .service{border:1px solid var(--line);padding:22px 17px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between}
+    .service small{font-size:10px;color:var(--muted);letter-spacing:.12em}
+    .service b{font-size:16px;letter-spacing:-.03em}
+    .expertise{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+    .expertise p{font-size:15px;line-height:1.75;color:#5d5c55;margin:0;max-width:480px}
+    .pill-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+    .pill{border:1px solid var(--line);padding:10px 13px;font-size:11px;font-weight:700}
+    .companies{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .company{border:1px solid var(--line);padding:25px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}
+    .company:hover{background:white;transform:translateY(-3px)}
+    .company b{font-size:22px;letter-spacing:-.05em}
+    .company span{font-size:11px;color:var(--muted)}
+    .casebox{padding:32px;background:#e9e8e1;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .casebox p{font-size:14px;color:#5d5c55;line-height:1.6;margin:0;max-width:500px}
+    .casebox b{font-size:24px;letter-spacing:-.05em}
+    .contact{background:var(--lime);padding:55px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+    .contact h2{font-size:clamp(42px,6vw,72px);max-width:650px}
+    .contact p{font-size:13px;line-height:1.6;max-width:420px}
+    .contact-links{display:flex;flex-direction:column;gap:12px;min-width:190px}
+    .contact-links a{font-weight:800;font-size:14px;border-bottom:1px solid rgba(0,0,0,.3);padding-bottom:9px}
+    footer{padding:26px 0 34px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:11px;color:#77766f}
+    footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:28px}.hero-side{min-height:170px}.stats{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:repeat(2,1fr)}.expertise{grid-template-columns:1fr;gap:20px}.section-head{display:block}.section-note{margin-top:18px}.contact{grid-template-columns:1fr;padding:34px 25px}.contact-links{max-width:300px}.highlight{grid-template-columns:1fr;padding:28px}.companies{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.wrap{width:min(100% - 32px,1160px)}.stats{grid-template-columns:1fr 1fr}.stat{padding:18px 14px;min-height:135px}.stat strong{font-size:34px}.companies{grid-template-columns:1fr}.casebox{display:block;padding:24px}.casebox b{display:block;margin-top:20px}footer{align-items:flex-start;flex-direction:column}.hero{padding-top:52px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">НАТАЛІЯ ГЕВКО<span>Marketing · Design</span></a>
+      <nav><a href="#results">Результати</a><a href="#expertise">Експертиза</a><a href="#companies">Клієнти</a><a href="#contacts">Контакти</a></nav>
+      <a class="contact-top" href="#contacts">Обговорити проєкт ↗</a>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Маркетолог · Дизайнер</div>
+          <h1>Ідеї, що<br><em>працюють</em><br>на результат.</h1>
+          <p class="intro">Допомагаю бізнесам зростати завдяки продуманому маркетингу, таргетованій рекламі та дизайну, який привертає увагу й перетворює її на результат.</p>
+          <div class="actions">
+            <a class="btn" href="https://t.me/talka_myus" target="_blank" rel="noopener">Зв’язатися в Telegram ↗</a>
+            <a class="btn secondary" href="#results">Мої результати ↓</a>
+          </div>
+        </div>
+        <aside class="hero-side">
+          <div class="eyebrow">Фокус на ефективності</div>
+          <div><div class="big">500%</div><p>середній показник окупності рекламних інвестицій (ROAS)</p></div>
+        </aside>
+      </div>
+
+      <section id="results">
+        <div class="section-head">
+          <div><div class="eyebrow">01 / Результати в цифрах</div><h2>Досвід, підкріплений<br>цифрами.</h2></div>
+          <p class="section-note">Маркетинг має не просто виглядати красиво — він має допомагати бізнесу досягати вимірюваних цілей.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>5+ років</strong><span>досвіду в таргетованій рекламі</span></div>
+          <div class="stat"><strong>250+</strong><span>реалізованих проєктів</span></div>
+          <div class="stat"><strong>29</strong><span>країн, з якими працювала</span></div>
+          <div class="stat"><strong>$35 млн</strong><span>зароблено клієнтам</span></div>
+          <div class="stat"><strong>$5 млн</strong><span>реалізованого рекламного бюджету</span></div>
+          <div class="stat"><strong>$4 000</strong><span>максимальний денний рекламний бюджет в управлінні</span></div>
+          <div class="stat"><strong>1 000+</strong><span>дизайн-макетів і відеокреативів створено</span></div>
+          <div class="stat"><strong>12 000</strong><span>підписників залучено за місяць для клієнта</span></div>
+        </div>
+        <div class="highlight">
+          <strong>$500<br>→ 12K</strong>
+          <p>Приклад результату: 12 000 підписників для клієнта за один місяць із рекламним бюджетом $500.</p>
+        </div>
+      </section>
+
+      <section id="expertise">
+        <div class="section-head">
+          <div><div class="eyebrow">02 / Напрями роботи</div><h2>Маркетингова<br>експертиза.</h2></div>
+          <p class="section-note">Працюю з різними бізнес-моделями та адаптую рекламну стратегію під цілі конкретного проєкту.</p>
+        </div>
+        <div class="services">
+          <div class="service"><small>01</small><b>EdTech</b></div>
+          <div class="service"><small>02</small><b>Лідогенерація</b></div>
+          <div class="service"><small>03</small><b>B2B</b></div>
+          <div class="service"><small>04</small><b>E-commerce</b></div>
+          <div class="service"><small>05</small><b>B2C</b></div>
+        </div>
+        <div class="expertise" style="margin-top:42px">
+          <div><div class="eyebrow">Що поєдную в роботі</div><h2 style="font-size:38px">Стратегія +<br>реклама + дизайн.</h2></div>
+          <div><p>Від розуміння аудиторії та формування рекламної пропозиції — до запуску кампаній, аналізу показників і створення креативів. У центрі роботи — цілі бізнесу та результат, який можна виміряти.</p><div class="pill-list"><span class="pill">Таргетована реклама</span><span class="pill">Маркетингова стратегія</span><span class="pill">Рекламний дизайн</span><span class="pill">Відеокреативи</span><span class="pill">Аналітика</span></div></div>
+        </div>
+      </section>
+
+      <section id="companies">
+        <div class="section-head">
+          <div><div class="eyebrow">03 / Досвід співпраці</div><h2>Компанії, з якими<br>працювала.</h2></div>
+          <p class="section-note">Досвід співпраці з брендами та організаціями з різних сфер.</p>
+        </div>
+        <div class="companies">
+          <a class="company" href="https://truskavetska.com.ua/" target="_blank" rel="noopener"><b>Трускавецька</b><span>Перейти на сайт ↗</span></a>
+          <a class="company" href="https://iccua.org/" target="_blank" rel="noopener"><b>ICC</b><span>Перейти на сайт ↗</span></a>
+          <a class="company" href="https://www.wtc.com/" target="_blank" rel="noopener"><b>WTC</b><span>Перейти на сайт ↗</span></a>
+        </div>
+      </section>
+
+      <section>
+        <div class="casebox">
+          <div><div class="eyebrow">04 / Практичний досвід</div><p style="margin-top:13px">Кейси, деталі проєктів, рекламні стратегії та результати — за запитом. Напишіть, щоб отримати приклади, релевантні вашій ніші.</p></div>
+          <b>Кейси — за запитом ↗</b>
+        </div>
+      </section>
+
+      <section id="contacts" style="border-top:0;padding-top:20px">
+        <div class="contact">
+          <div><div class="eyebrow">Є задача для маркетингу?</div><h2>Давайте обговоримо ваш проєкт.</h2><p>Зв’яжіться зі мною зручним способом — відповім і зорієнтую щодо наступних кроків.</p></div>
+          <div class="contact-links">
+            <a href="tel:+380509371611">+38 050 937 16 11 ↗</a>
+            <a href="https://t.me/talka_myus" target="_blank" rel="noopener">Telegram @talka_myus ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year">2026</span> Наталія Гевко · Маркетолог — дизайнер</span>
+      <a href="https://docs.google.com/document/d/1DyJFkUmq70BzTsjO7q8w3V2actS2ELhCs7zHD39gpVA/edit?usp=sharing" target="_blank" rel="noopener">Публічна оферта ↗</a>
+    </footer>
+  </div>
+</body>
+</html>
